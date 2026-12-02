@@ -1,2 +1,2 @@
 # susrujana-website
-Official website for the Susrujana writing app
+Official website for the Susrujana writing app.
