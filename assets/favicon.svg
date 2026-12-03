@@ -1,1 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="32" fill="#344d3f"/><text x="32" y="43" text-anchor="middle" font-size="35" fill="#fffefa" font-family="serif">ସ</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="13" fill="#f7f1e5"/>
+  <path d="M19 3.5h26L60.5 19v26L45 60.5H19L3.5 45V19z" fill="#fbf8f1" stroke="#a44c2e" stroke-width="3"/>
+  <path d="M21 7.5h22L56.5 21v22L43 56.5H21L7.5 43V21z" fill="none" stroke="#d8b99d" stroke-width="1.2"/>
+  <text x="32" y="43" text-anchor="middle" font-size="33" fill="#211c17" font-family="serif">ସ</text>
+  <style>
+    @media(prefers-color-scheme:dark){
+      rect{fill:#1c1713}
+      path:first-of-type{fill:#251e18;stroke:#c58a56}
+      path:nth-of-type(2){stroke:#98643f}
+      text{fill:#f3ebdd}
+    }
+  </style>
+</svg>

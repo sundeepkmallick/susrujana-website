@@ -1,0 +1,6 @@
+# Keep deployment metadata and repository documentation out of the public asset manifest.
+wrangler.jsonc
+README.md
+.assetsignore
+.git/
+.wrangler/

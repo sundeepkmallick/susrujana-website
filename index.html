@@ -3,17 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f3ed">
+    <meta name="theme-color" content="#f5efe2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1713" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="/assets/favicon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+
   <meta name="description" content="Susrujana is an offline-first writing space designed for Odia novelists, with manuscript tools and voice dictation.">
   <title>Susrujana — Your stories, in your words</title>
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  
   <link rel="stylesheet" href="/assets/site.css">
   <script src="/assets/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="/" aria-label="Susrujana home"><span class="brand-mark">ସ</span><span>susrujana</span></a>
+    <a class="brand" href="/" aria-label="Susrujana home"><picture class="brand-mark"><source srcset="/assets/favicon-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/favicon-light.svg" alt="" width="36" height="36"></picture><span>susrujana</span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main navigation">
       <a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/support/">Support</a>
@@ -42,6 +46,6 @@
     </section>
     <section class="closing section-wrap"><p class="eyebrow">The author stays in control</p><h2>Tools should support the story.<br><em>They should never take it over.</em></h2><p>Susrujana is being designed around your authorship. Writing remains yours; assisted suggestions are there for you to review and decide on.</p><a class="text-link" href="/about/">Read about the project <span aria-hidden="true">→</span></a></section>
   </main>
-  <footer class="site-footer"><a class="brand footer-brand" href="/"><span class="brand-mark">ସ</span><span>susrujana</span></a><p>A writing space for stories in Odia.</p><div class="footer-links"><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/support/">Support</a></div><small>© <span data-year></span> Susrujana. All rights reserved.</small></footer>
+  <footer class="site-footer"><a class="brand footer-brand" href="/"><picture class="brand-mark"><source srcset="/assets/favicon-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/favicon-light.svg" alt="" width="36" height="36"></picture><span>susrujana</span></a><p>A writing space for stories in Odia.</p><div class="footer-links"><a href="/about/">About</a><a href="/privacy/">Privacy</a><a href="/support/">Support</a></div><small>© <span data-year></span> Susrujana. All rights reserved.</small></footer>
 </body>
 </html>
